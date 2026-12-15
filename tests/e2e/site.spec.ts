@@ -9,7 +9,7 @@ const animations = {
 } as const;
 const analyticsScript =
   'https://www.googletagmanager.com/gtag/js?id=UA-43238538-1';
-const spotifyEndpoint = 'https://api.joshspicer.com/api/spotify';
+const spotifyEndpoint = 'https://spicer.dev/api/spotify';
 const repositoryEditorUrl =
   'https://github.dev/joshspicer/joshspicer.github.io';
 

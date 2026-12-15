@@ -26,7 +26,7 @@ export default defineConfig({
     server: {
       proxy: {
         '/api/spotify': {
-          target: 'https://api.joshspicer.com',
+          target: 'https://spicer.dev',
           changeOrigin: true,
         },
       },

@@ -2,7 +2,7 @@ export const siteConfig = {
   name: 'Josh Spicer',
   description: 'Notes on software, security, homelabs, travel, and projects.',
   spotify: {
-    endpoint: 'https://api.joshspicer.com/api/spotify',
+    endpoint: 'https://spicer.dev/api/spotify',
     articleUrl: 'https://joshspicer.com/spotify-now-playing',
     pollIntervalMs: 60_000,
   },
